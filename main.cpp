@@ -73,26 +73,31 @@ int main()
 
 		}
 		cout << endl;
+
+		PlayerHP = PlayerHP < 0 ? 0 : PlayerHP;
+		MonsterHP = MonsterHP < 0 ? 0 : MonsterHP;
+
 		cout << "Player HP는 " << PlayerHP << "입니다" << endl;
 		cout << "Monster HP는 " << MonsterHP << "입니다" << endl;
 		cout << "-----------------------------------------------" << endl;
 
 	}
-
-	PlayerHP = PlayerHP < 0 ? 0 : PlayerHP;
-	MonsterHP = MonsterHP < 0 ? 0 : MonsterHP;
 	
 	cout << "Player HP는 " << PlayerHP << "입니다" << endl;
 	cout << "Monster HP는 " << MonsterHP << "입니다" << endl;
 	cout << endl;
 
-	if (PlayerHP == 0)
+	if (PlayerHP == 0 && MonsterHP != 0)
 	{
 		cout << "몬스터가 이겼습니다!" << endl;
 	}
-	if (MonsterHP == 0)
+	else if (MonsterHP == 0 && PlayerHP != 0)
 	{
 		cout << "플레이어가 이겼습니다!" << endl;
+	}
+	else
+	{
+		cout << "둘 다 졌습니다" << endl;
 	}
 
 	return 0;
