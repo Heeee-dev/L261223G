@@ -1,0 +1,6 @@
+﻿  main.cpp
+C:\Work\L261223\main.cpp(60,61): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Work\L261223\main.cpp(61,59): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+C:\Work\L261223\main.cpp(63,52): warning C4244: '-=': conversion from 'double' to 'int', possible loss of data
+C:\Work\L261223\main.cpp(64,53): warning C4244: '-=': conversion from 'double' to 'int', possible loss of data
+  L261223.vcxproj -> C:\Work\L261223\x64\Debug\L261223.exe
